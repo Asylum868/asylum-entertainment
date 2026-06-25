@@ -1,0 +1,50 @@
+[
+  {
+    "id": "demo-fashion-editorial",
+    "title": "Fashion Editorial",
+    "category": "fashion",
+    "alt": "Model wearing a statement fashion look",
+    "src": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=82",
+    "featured": true
+  },
+  {
+    "id": "demo-beauty-portrait",
+    "title": "Beauty Portrait",
+    "category": "beauty",
+    "alt": "Close beauty portrait with editorial styling",
+    "src": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=82",
+    "featured": true
+  },
+  {
+    "id": "demo-island-event",
+    "title": "Island Event",
+    "category": "event",
+    "alt": "Stylish guest at a Caribbean event",
+    "src": "https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&fit=crop&w=1400&q=82",
+    "featured": true
+  },
+  {
+    "id": "demo-resort-campaign",
+    "title": "Resort Campaign",
+    "category": "fashion",
+    "alt": "Resort fashion campaign photographed outdoors",
+    "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=82",
+    "featured": true
+  },
+  {
+    "id": "demo-golden-glow",
+    "title": "Golden Skin Glow",
+    "category": "beauty",
+    "alt": "Beauty portrait in warm golden light",
+    "src": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=82",
+    "featured": false
+  },
+  {
+    "id": "demo-nightlife",
+    "title": "Nightlife Story",
+    "category": "event",
+    "alt": "Fashionable nightlife event atmosphere",
+    "src": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=82",
+    "featured": false
+  }
+]

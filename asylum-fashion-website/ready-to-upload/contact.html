@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book a fashion, portrait, campaign, or event photography session with Asylum Entertainment.">
+  <meta name="theme-color" content="#050505"><title>Contact | Asylum Entertainment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="navbar" aria-label="Main navigation">
+    <a href="index.html" class="brand" aria-label="Asylum Entertainment home"><img class="brand-logo" src="assets/images/brand/asylum-logo-mark.png" alt=""><span><b>ASYLUM</b><small>Entertainment</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span aria-hidden="true">☰</span></button>
+    <div class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a class="active nav-cta" aria-current="page" href="contact.html">Book Shoot</a></div>
+  </nav></header>
+  <main id="main">
+    <section class="page-hero"><p class="eyebrow">Contact</p><h1>Ready to create your next Caribbean fashion story?</h1></section>
+    <section class="section contact-layout">
+      <div>
+        <p class="eyebrow">Let’s Make It Happen</p><h2>Book Asylum Entertainment</h2>
+        <p class="large-text">Send your shoot idea, preferred date, location, and style. We will help shape it into a strong visual concept.</p>
+        <div class="contact-details"><p><b>Email</b><a href="mailto:bookings@asylumentertainment.com">bookings@asylumentertainment.com</a></p><p><b>Based in</b><span>Trinidad &amp; Tobago</span></p></div>
+      </div>
+      <form class="contact-form" name="booking" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="booking">
+        <p class="hidden-field"><label>Do not fill this out: <input name="bot-field"></label></p>
+        <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone / WhatsApp <span>(optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
+        <label>Type of shoot<select name="service" data-service-select><option>Model Portfolio</option><option>Fashion Campaign</option><option>Event Coverage</option><option>Creative Project</option></select></label>
+        <label>Tell us about your shoot<textarea name="message" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Send Booking Request</button>
+        <p class="form-note">Your details are used only to reply to your booking request.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="footer"><p>© <span data-current-year>2026</span> Asylum Entertainment.</p><div><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a></div></footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
